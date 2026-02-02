@@ -1,0 +1,39 @@
+body {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  background-color: #ffd6e0;
+  padding-top: 50px;
+}
+
+h1 {
+  font-size: 40px;
+}
+
+.buttons {
+  margin-top: 30px;
+}
+
+button {
+  font-size: 24px;
+  padding: 12px 30px;
+  margin: 20px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+#yes {
+  background-color: #ff4d6d;
+  color: white;
+  transition: transform 0.3s;
+}
+
+#no {
+  background-color: #ccc;
+}
+
+#gif {
+   width: 250px;
+  display: block; 
+  margin: 20px auto;
+}
